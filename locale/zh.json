@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Connect Trae bili Bridge",
+    "description": "在 dsh-connect-trae-models（MIT 上游）基础上，把 Trae 出站 chat 请求经本地 bili 代理归属到当前 DSH 会话。共用原有账号池与凭据，作为独立 provider（trae-bili / trae-bili-global）与原版共存；注入四个 bili 插件头，支持 BILI_BRIDGE_ENABLED=0 旁路。"
+  }
+}

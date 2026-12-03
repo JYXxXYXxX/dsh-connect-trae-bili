@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Connect Trae bili Bridge",
+    "description": "Fork of dsh-connect-trae-models (MIT) that tunnels only outbound Trae chat requests through the local bili proxy so they are attributed to the live DSH conversation. Keeps the same multi-account credential pool; registers separate providers (trae-bili / trae-bili-global); adds four bili plugin headers and supports BILI_BRIDGE_ENABLED=0 bypass."
+  }
+}
